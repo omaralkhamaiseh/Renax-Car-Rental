@@ -38,3 +38,9 @@ body {
   border-radius: 100px;
   padding: 50px;
 }
+
+#reviews {
+  text-align: center;
+  color: white;
+}
+

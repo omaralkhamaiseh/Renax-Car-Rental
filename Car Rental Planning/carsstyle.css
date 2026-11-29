@@ -123,3 +123,8 @@ background-color: #9c7f41;
 .rent-btn:hover {
   background-color: #e5b95b;
 }
+
+#rental-guide {
+  text-align: center;
+  padding: 20px;
+}
